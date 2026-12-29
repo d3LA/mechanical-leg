@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 450" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">
+<title>Start and goal position of the two-link leg</title>
+<line x1="140.0" y1="34.0" x2="280.0" y2="34.0" stroke="#9198a1" stroke-width="6" stroke-linecap="round"/>
+<line x1="210.0" y1="56.0" x2="210.0" y2="216.0" stroke="#59636e" stroke-width="9" stroke-linecap="round"/><line x1="210.0" y1="216.0" x2="210.0" y2="408.0" stroke="#59636e" stroke-width="9" stroke-linecap="round"/><circle cx="210.0" cy="216.0" r="9" fill="#0d1117" stroke="#59636e" stroke-width="5"/>
+<line x1="210.0" y1="56.0" x2="237.8" y2="213.6" stroke="#5eead4" stroke-width="10" stroke-linecap="round"/><line x1="237.8" y1="213.6" x2="237.8" y2="405.6" stroke="#5eead4" stroke-width="10" stroke-linecap="round"/><circle cx="237.8" cy="213.6" r="11" fill="#0d1117" stroke="#5eead4" stroke-width="5"/><circle cx="210.0" cy="56.0" r="11" fill="#0d1117" stroke="#5eead4" stroke-width="5"/>
+<text x="302.0" y="60.0" fill="#f0f6fc" font-weight="600" text-anchor="start">Hip motor</text><text x="267.8" y="219.6" fill="#f0f6fc" font-weight="600" text-anchor="start">Knee motor</text>
+<text x="267.8" y="144.8" fill="#9198a1" font-weight="400" text-anchor="start">Thigh</text><text x="267.8" y="303.6" fill="#9198a1" font-weight="400" text-anchor="start">Shank</text>
+<text x="186.0" y="374.0" fill="#9198a1" font-weight="600" text-anchor="end">Start</text><text x="186.0" y="396.0" fill="#9198a1" font-weight="400" text-anchor="end">hanging at rest</text>
+<text x="267.8" y="374.0" fill="#5eead4" font-weight="600" text-anchor="start">Goal</text><text x="267.8" y="396.0" fill="#f0f6fc" font-weight="400" text-anchor="start">thigh 10° from vertical, knee bent 10°</text>
+</svg>
